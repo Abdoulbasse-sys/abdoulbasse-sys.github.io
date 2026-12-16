@@ -339,3 +339,13 @@ footer {
     margin-bottom: 30px;
     box-shadow: 0 0 30px rgba(37, 99, 235, 0.4);
 }
+.btn-cv {
+    background: transparent;
+    border: 2px solid #ffffff;
+    margin-left: 12px;
+}
+
+.btn-cv:hover {
+    background: #ffffff;
+    color: #2563eb;
+}
